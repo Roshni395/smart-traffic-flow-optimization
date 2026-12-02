@@ -224,10 +224,11 @@ class TrafficEnv:
     def snapshot(self) -> dict:
         """Real vehicle positions, signals and queues for the live dashboard."""
         vehicles = []
+        cx, cy = self.conn.junction.getPosition("C")  # SUMO offsets the network origin
         for vid in self.conn.vehicle.getIDList():
             x, y = self.conn.vehicle.getPosition(vid)
             vehicles.append({
-                "id": vid, "x": x, "y": y,
+                "id": vid, "x": x - cx, "y": y - cy,
                 "angle": self.conn.vehicle.getAngle(vid),
                 "speed": self.conn.vehicle.getSpeed(vid),
             })

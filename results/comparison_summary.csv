@@ -1,0 +1,9 @@
+scenario,controller,avg_wait_time_s,avg_queue_length,throughput,avg_travel_time_s
+high,DQN,45.75,43.61,689.4,116.23
+high,Fixed-time,55.29,53.41,719.2,91.98
+low,DQN,4.93,1.65,289.6,41.06
+low,Fixed-time,11.22,3.76,286.8,48.07
+medium,DQN,9.6,6.33,559.2,49.29
+medium,Fixed-time,16.13,10.6,551.8,56.33
+unequal,DQN,9.11,5.87,545.4,48.77
+unequal,Fixed-time,52.61,32.69,471.0,86.66

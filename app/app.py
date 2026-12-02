@@ -163,7 +163,8 @@ def page_agent():
     if log_path.exists():
         log = pd.read_csv(log_path)
         a, b = st.columns(2)
-        a.plotly_chart(px.line(log, x="episode", y="total_reward", title="Training reward per episode",
+        a.plotly_chart(px.line(log, x="episode", y="total_reward", color="scenario",
+                               title="Training reward per episode (by scenario)",
                                template="plotly_dark"), use_container_width=True)
         b.plotly_chart(px.line(log, x="episode", y="avg_wait_time_s", color="scenario",
                                title="Average wait time during training", template="plotly_dark"),
@@ -285,6 +286,8 @@ def page_about():
 
 PAGES = {"Home": page_home, "Live Simulation": page_live, "RL Agent": page_agent,
          "Performance Comparison": page_compare, "About": page_about}
-choice = st.sidebar.radio("Navigate", list(PAGES))
+_names = list(PAGES)
+_q = st.query_params.get("page")
+choice = st.sidebar.radio("Navigate", _names, index=_names.index(_q) if _q in _names else 0)
 st.sidebar.caption("Smart Traffic Flow Optimization")
 PAGES[choice]()

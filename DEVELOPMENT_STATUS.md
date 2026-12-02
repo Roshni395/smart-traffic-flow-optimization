@@ -1,20 +1,21 @@
 # Development Status
 
-Last updated: 2026-12-02
+Last updated: 2026-12-02. All planned work is complete.
 
 ## Done
-- [x] Project folder, virtual environment, `.gitignore`, `requirements.txt`
-- [x] `config.py`: signal timing and the four traffic scenarios
-- [x] `network.py`: SUMO intersection and route-file generation (not yet run)
-- [x] `env.py`: TraCI environment with safe signal state machine (not yet run)
+- [x] SUMO four-way intersection, four scenarios, route generation
+- [x] TrafficEnv with safe signal state machine (min green, yellow, all-red, max green)
+- [x] Fixed-time baseline and DQN agent (Q-net, target net, replay, epsilon-greedy, Bellman)
+- [x] Trained 60 episodes -> `models/dqn_traffic.pt`; log in `results/training_log.csv`
+- [x] Evaluated 4 scenarios x 5 seeds -> `results/comparison_*.csv`, charts in `results/*.png`
+- [x] Streamlit dashboard, five pages, tested in a real browser
+- [x] 13 automated tests passing
+- [x] README, demo guide, viva notes, screenshots
 
-## Next
-- [x] SUMO verified; fixed-time baseline runs (~5s per episode)
-- [ ] Fixed-time controller and baseline run
-- [ ] DQN agent, training, evaluation
-- [ ] Streamlit dashboard
-- [ ] Tests, documentation, final push
+## How to resume
+`pip install -r requirements.txt`, CPU torch, `$env:PYTHONPATH="src"`, then see README "Usage".
 
-## Notes
-- Simulator: SUMO via the `eclipse-sumo` pip package (CityFlow has no Windows build).
-- Remote: https://github.com/Roshni395/smart-traffic-flow-optimization
+## Known issues / honest notes
+- In high traffic the DQN has lower waits but lower throughput and longer travel time than fixed-time.
+- Single trained model, short training; no switching penalty in the reward.
+- Screenshots were taken with Playwright driving Chrome against the running dashboard.

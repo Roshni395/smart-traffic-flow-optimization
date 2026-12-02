@@ -1,0 +1,15 @@
+<routes>
+  <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" color="0,180,255"/>
+  <flow id="f_N_straight" type="car" begin="0" end="900" from="N_in" to="S_out" departLane="best" departSpeed="max" period="exp(0.050000)"/>
+  <flow id="f_N_right" type="car" begin="0" end="900" from="N_in" to="W_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_N_left" type="car" begin="0" end="900" from="N_in" to="E_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_E_straight" type="car" begin="0" end="900" from="E_in" to="W_out" departLane="best" departSpeed="max" period="exp(0.050000)"/>
+  <flow id="f_E_right" type="car" begin="0" end="900" from="E_in" to="N_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_E_left" type="car" begin="0" end="900" from="E_in" to="S_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_S_straight" type="car" begin="0" end="900" from="S_in" to="N_out" departLane="best" departSpeed="max" period="exp(0.050000)"/>
+  <flow id="f_S_right" type="car" begin="0" end="900" from="S_in" to="E_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_S_left" type="car" begin="0" end="900" from="S_in" to="W_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_W_straight" type="car" begin="0" end="900" from="W_in" to="E_out" departLane="best" departSpeed="max" period="exp(0.050000)"/>
+  <flow id="f_W_right" type="car" begin="0" end="900" from="W_in" to="S_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+  <flow id="f_W_left" type="car" begin="0" end="900" from="W_in" to="N_out" departLane="best" departSpeed="max" period="exp(0.016667)"/>
+</routes>
