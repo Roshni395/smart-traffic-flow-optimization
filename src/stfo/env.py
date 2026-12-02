@@ -208,6 +208,10 @@ class TrafficEnv:
             reward_acc += -(halting + 0.02 * waiting) / 20.0
         return reward_acc / max(seconds, 1)
 
+    def advance(self, seconds: int = 1) -> float:
+        """Advance the real simulation (used by the dashboard for smooth animation)."""
+        return self._advance(seconds)
+
     def step(self, action: int):
         """Apply an action, simulate DECISION_INTERVAL seconds, return transition."""
         self.target = int(action)
