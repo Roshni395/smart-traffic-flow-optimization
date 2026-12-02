@@ -25,7 +25,7 @@ DECISION_INTERVAL = 5       # agent acts every 5 simulated seconds
 FIXED_GREEN = 30            # fixed-time controller green per phase
 
 # ---- Episode ----------------------------------------------------------------
-EPISODE_SECONDS = 1800      # 30 simulated minutes per episode
+EPISODE_SECONDS = 900       # 15 simulated minutes per episode
 
 # ---- Scenarios: vehicles per hour on each approach --------------------------
 # Each approach splits 60% straight, 20% right, 20% left.

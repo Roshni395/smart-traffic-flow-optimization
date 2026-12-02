@@ -9,7 +9,7 @@ Last updated: 2026-12-02
 - [x] `env.py`: TraCI environment with safe signal state machine (not yet run)
 
 ## Next
-- [ ] Finish dependency install, verify SUMO runs
+- [x] SUMO verified; fixed-time baseline runs (~5s per episode)
 - [ ] Fixed-time controller and baseline run
 - [ ] DQN agent, training, evaluation
 - [ ] Streamlit dashboard
