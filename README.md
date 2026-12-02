@@ -10,6 +10,8 @@ There is no mock data.
 
 ![Live simulation](docs/screenshots/02_Live_Simulation.png)
 
+**Demo video:** [`docs/demo.webm`](docs/demo.webm), a screen recording of the real dashboard: live simulation with fixed-time then DQN, the RL agent page, and the side-by-side comparison.
+
 ## Results (measured, not claimed)
 
 Both controllers were evaluated on 4 scenarios x 5 random seeds (15-minute simulated episodes).
